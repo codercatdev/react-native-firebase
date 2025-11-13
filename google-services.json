@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "525153736826",
+    "project_id": "fir-expo-app-84926",
+    "storage_bucket": "fir-expo-app-84926.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525153736826:android:2036b2a57e13d6353383c3",
+        "android_client_info": {
+          "package_name": "dev.codingcat.firebase_expo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbNY1cK5Pakc-RuBAx72MwYyrJpgz4uZA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
